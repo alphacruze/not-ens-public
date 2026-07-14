@@ -1,0 +1,44 @@
+[
+  {
+    "name": "x2xPay",
+    "url": "https://x2xpay.me",
+    "description": "Register and send payments with XNS names. The easiest way to use permanent on-chain identity for payments.",
+    "logo": "",
+    "supportedServices": ["xns"]
+  },
+  {
+    "name": "wei.domains",
+    "url": "https://wei.domains",
+    "description": "Official Wei Name Service registration dApp for .wei names.",
+    "logo": "",
+    "supportedServices": ["wns"]
+  },
+  {
+    "name": "gwei.domains",
+    "url": "https://gwei.domains",
+    "description": "Official Gwei Name Service registration dApp for .gwei names.",
+    "logo": "",
+    "supportedServices": ["gns"]
+  },
+  {
+    "name": "XNS",
+    "url": "https://xns.name",
+    "description": "Official XNS website for permanent Ethereum naming.",
+    "logo": "",
+    "supportedServices": ["xns"]
+  },
+  {
+    "name": "MegaNames",
+    "url": "https://meganame.market",
+    "description": "Register and trade .mega names on MegaETH.",
+    "logo": "",
+    "supportedServices": ["mega"]
+  },
+  {
+    "name": "not_ens",
+    "url": "/",
+    "description": "Unified multi-name-service registration, profile, and transfer hub.",
+    "logo": "",
+    "supportedServices": ["xns", "wns", "gns", "mega"]
+  }
+]

@@ -1,0 +1,137 @@
+/* Stitch v2 design tokens — gradients, blobs, shadows */
+
+.main {
+  position: relative;
+  background: linear-gradient(135deg, #f0f7ff 0%, #fffaf7 50%, #f5f9ff 100%);
+}
+
+.page-background {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.page-background .blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(80px);
+}
+
+.page-background .blob-blue {
+  width: 55%;
+  height: 70%;
+  top: -10%;
+  left: -15%;
+  background: radial-gradient(ellipse, rgba(147, 197, 253, 0.4) 0%, rgba(191, 219, 254, 0.2) 45%, transparent 70%);
+}
+
+.page-background .blob-peach {
+  width: 50%;
+  height: 65%;
+  top: 5%;
+  right: -20%;
+  background: radial-gradient(ellipse, rgba(253, 186, 116, 0.4) 0%, rgba(254, 215, 170, 0.2) 45%, transparent 70%);
+}
+
+.page-background .blob-blue-soft {
+  width: 40%;
+  height: 50%;
+  bottom: -5%;
+  left: 20%;
+  background: radial-gradient(ellipse, rgba(186, 230, 253, 0.27) 0%, transparent 70%);
+}
+
+.search-bar {
+  box-shadow: 0 8px 32px rgba(1, 88, 155, 0.15);
+}
+
+.info-card {
+  box-shadow: 0 4px 24px rgba(1, 88, 155, 0.08);
+}
+
+.service-icon img {
+  object-fit: contain;
+}
+
+.card-icon {
+  flex-shrink: 0;
+}
+
+.service-icon-letter.gns {
+  background-color: #01589B;
+  color: #ffffff;
+}
+
+.home-page .services-grid .info-card {
+  margin: 0 10px 20px;
+}
+
+header {
+  background-color: rgba(255, 255, 255, 0.7);
+  border-bottom: none;
+}
+
+/* Profile page */
+.profile-page.page {
+  width: min(560px, 100%);
+  margin-inline: auto;
+  align-items: center;
+  text-align: center;
+}
+
+.profile-page .wallet-row {
+  justify-content: center;
+}
+
+.profile-page .names-grid {
+  gap: 12px;
+  justify-content: center;
+}
+
+.profile-page .name-card {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.profile-page .primary-select-input {
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.profile-page .primary-select-input option {
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin: 4px 0;
+}
+
+.profile-page .pending-panel {
+  width: 100%;
+  text-align: center;
+}
+
+/* Migrate records — wrap long values */
+.records-preview .record-row {
+  gap: 12px;
+}
+
+.records-preview .record-value {
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+/* Migrate target selection */
+.migrate-page .target-row {
+  font: inherit;
+}
+
+.migrate-page .target-row.selected.mode-mint {
+  border-color: #01589B;
+  background-color: #e8f4fc;
+}
+
+.migrate-page .target-row.selected.mode-records {
+  border-color: #16a34a;
+  background-color: #f0fdf4;
+}
